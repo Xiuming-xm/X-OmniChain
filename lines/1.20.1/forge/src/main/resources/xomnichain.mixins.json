@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xiuming.xomnichain.forgemixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "ExperienceOrbMixin",
+    "LevelMixin",
+    "BlockPopResourceMixin",
+    "ServerLevelDropMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,34 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "xomnichain"
+version = "${version}"
+displayName = "X-OmniChain"
+authors = "Xiuming_xm"
+description = '''
+Chain mining with normal, shape, blast and container-bind modes.
+Drops are captured and routed into bound containers; mining is spread over ticks.
+'''
+
+[[dependencies.xomnichain]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[0.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "xcore"
+mandatory = true
+versionRange = "[0.21.1,)"
+ordering = "AFTER"
+side = "BOTH"

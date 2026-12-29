@@ -1,0 +1,65 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "xomnichain"
+version = "${version}"
+displayName = "X-OmniChain"
+authors = "Xiuming_xm"
+description = '''
+Chain mining with normal, shape, blast and container-bind modes.
+Drops are captured and routed into bound containers; mining is spread over ticks.
+'''
+
+[[mixins]]
+config = "xomnichain.mixins.json"
+
+[[dependencies.xomnichain]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.11,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.11, 1.21.12)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "xcore"
+type = "required"
+versionRange = "[0.21.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "ae2"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "curios"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "sophisticatedbackpacks"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xomnichain]]
+modId = "sophisticatedcore"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

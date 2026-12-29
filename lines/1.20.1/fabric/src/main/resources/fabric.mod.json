@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "xomnichain",
+  "version": "${version}",
+  "name": "X-OmniChain",
+  "description": "Chain mining with normal, shape, blast and container-bind modes. Drops are captured and routed into bound containers; mining is spread over ticks.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.xiuming.xomnichain.fabric.XOmniChainFabric"
+    ],
+    "client": [
+      "com.xiuming.xomnichain.fabric.XOmniChainFabricClient"
+    ],
+    "modmenu": [
+      "com.xiuming.xomnichain.fabric.XOmniChainModMenu"
+    ]
+  },
+  "mixins": [
+    "xomnichain.mixins.json"
+  ],
+  "accessWidener": "xomnichain.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": ">=1.20.1 <1.20.2",
+    "fabric-api": "*",
+    "xcore": ">=0.21.1"
+  },
+  "suggests": {
+    "modmenu": ">=11.0.0"
+  }
+}
